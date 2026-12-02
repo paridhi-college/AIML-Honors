@@ -1,0 +1,19 @@
+numpy>=2.0
+pandas>=2.2
+patsy>=1.0
+statsmodels>=0.14
+scikit-learn>=1.5
+scipy>=1.13
+numba>=0.61
+h5py>=3.11
+pyarrow>=16
+matplotlib>=3.9
+seaborn>=0.13
+pyspark>=3.5        # needs Java 17+ on PATH
+torch>=2.3
+torchvision>=0.18
+fastai>=2.7
+Pillow>=10
+build>=1.2          # only needed to rebuild the wheel
+setuptools>=68
+wheel
